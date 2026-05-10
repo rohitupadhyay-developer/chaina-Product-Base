@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inditex Navigation - Centered Logo</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="css/custom.css">
+    
+</head>
+<body>
+  
+ 
+
+    <style>
+        body {
+            font-family: 'cormorant garamond',  'cormorant garamond';
+            padding-top: 100px; /* Just for demo visibility */
+            background-color: #f8f9fa;
+        }
+
+        .navbar-custom {
+            background-color: #fff;
+            padding: 15px 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .nav-link-custom {
+            color: #333 !important;
+            font-weight: 500;
+            margin-right: 20px;
+            font-size: 15px;
+        }
+
+        .nav-link-custom:hover {
+            color: #0056b3 !important;
+        }
+
+        .utility-nav {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            font-weight: 700;
+            color: #333;
+        }
+        .utility-item {
+            margin-left: 20px;
+            cursor: pointer;
+        }
+
+       
+        .brand-text {
+            font-weight: 900;
+            color: #002060;
+            font-size: 22px;
+            letter-spacing: 1px;
+            line-height: 1.1;
+        }
+        .brand-sub {
+            font-size: 10px;
+            color: #555;
+            display: block;
+            font-weight: normal;
+        }
+
+        @media (min-width: 992px) {
+            .navbar-brand-centered {
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            
+            .navbar-nav {
+                margin-right: 150px; 
+            }
+        }
+
+        @media (max-width: 991px) {
+            .utility-nav {
+                display: none; 
+            }
+            
+           
+            .navbar-brand-centered {
+                margin: 0 auto;
+            }
+            
+            
+            .navbar-collapse {
+                margin-top: 15px;
+                border-top: 1px solid #eee;
+                padding-top: 10px;
+                text-align: center;
+            }
+            
+            .utility-mobile {
+                display: block;
+                margin-top: 15px;
+                padding-top: 15px;
+                border-top: 1px dashed #ddd;
+            }
+        }
+    </style>
+
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container-fluid position-relative">
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <a class="navbar-brand navbar-brand-centered" href="#">
+                <img src="images/logo.jpeg" alt="Logo" class="me-2  d-inline-block align-top " style="height: 50px; width: auto;">
+               
+            </a>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link nav-link-custom dropdown-toggle" href="#" data-bs-toggle="dropdown">Product Categories</a>
+                        <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Cotton Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Spandex Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Nylon Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Blended Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Twill Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Satin Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Customized Fabrics</a></li>
+</ul>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="#">News</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="d-lg-none utility-mobile">
+                    <span class="fw-bold me-3">CHINA</span>
+                    <!-- <span class="text-muted me-3">EN / ES</span> 
+                    <i class="fas fa-search"></i>-->
+                </div>
+
+            </div>
+
+            <div class="utility-nav d-none d-lg-flex ms-auto">
+                <div class="utility-item">CHINA</div>
+                <!-- <div class="utility-item text-muted">EN / ES</div>
+                <div class="utility-item"><i class="fas fa-search"></i></div> -->
+            </div>
+
+        </div>
+    </nav>
+
+
+  
+
+
+  <!-- section ends here  -->
+
+  <!-- PRODUCTS STARS HERE -->
+ <section style="padding: 80px 0; background-color: #fcfcfc; margin-top: 70px ;">
+    <div class="container">
+        
+        <div class="row mb-5 text-center">
+            <div class="col-12">
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                    <button class="filter-btn active">100% Cotton Fabric</button>
+                    <button class="filter-btn">Cotton Spandex Fabric</button>
+                    <button class="filter-btn">Cotton Polyester Spandex Fabric</button>
+                    <button class="filter-btn">Cotton Nylon Spandex Fabric</button>
+                    <button class="filter-btn">Cotton/Modal/Tencel/Viscose-Blend</button>
+                    <button class="filter-btn">Other Fabric</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mb-5">
+            <h2 style="font-family: 'Playfair Display', serif; font-weight: 700; color: #1a2a3a;">100% Cotton Fabric</h2>
+            <p style="color: #666;">Total 12 products available in this category</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+            
+            <div class="col">
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-4.jpg" alt="100% Cotton Canvas">
+                    </div>
+                    <div class="product-info">
+                        <h6>New Style 100% Cotton Canvas Fabric With Weight 120GSM</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/modal-fabric.jpg" alt="Cotton Twill">
+                    </div>
+                    <div class="product-info">
+                        <h6>2018 New Hot Sale Shiny Work Wear Uniform 100% Cotton Twill Fabric</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-1.jpg" alt="Trouser Fabric">
+                    </div>
+                    <div class="product-info">
+                        <h6>Hot Sale China Supplier Twill Trouser Material Cotton Fabrics</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-2.jpg" alt="Double Layer">
+                    </div>
+                    <div class="product-info">
+                        <h6>Factory Direct Sale 100% Cotton Twill Garment Fabric</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-3.jpg" alt="Dobby Cloth">
+                    </div>
+                    <div class="product-info">
+                        <h6>100% Cotton Dobby Cloth Material High Grade Fabric</h6>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+
+        <div class="text-center mt-5">
+            <nav class="mb-4">
+                <ul class="pagination justify-content-center custom-pagination">
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">Next Page</a></li>
+                    <li class="page-item"><a class="page-link" href="#">Last Page</a></li>
+                </ul>
+            </nav>
+            <button class="request-btn">Request Catalog</button>
+        </div>
+
+    </div>
+</section>
+
+<style>
+    .filter-btn {
+        background: #fff;
+        border: 1px solid #dee2e6;
+        padding: 8px 16px;
+        border-radius: 6px;
+        font-size: 0.85rem;
+        color: #495057;
+        transition: 0.3s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+        background: #222;
+        color: #fff;
+        border-color: #222;
+    }
+
+    .product-card {
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        border: 1px solid #eee;
+        transition: 0.3s;
+        height: 100%;
+    }
+    .product-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+    .product-img-box {
+        height: 220px;
+        background: #f8f8f8;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .product-img-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .product-info {
+        padding: 20px;
+        text-align: center;
+    }
+    .product-info h6 {
+        font-size: 0.9rem;
+        line-height: 1.4;
+        color: #555;
+        margin: 0;
+    }
+
+    .custom-pagination .page-link {
+        color: #222;
+        border: 1px solid #dee2e6;
+        margin: 0 3px;
+        border-radius: 4px;
+    }
+    .custom-pagination .page-item.active .page-link {
+        background-color: #222;
+        border-color: #222;
+        color: #fff;
+    }
+
+    .request-btn {
+        background: #222;
+        color: white;
+        padding: 12px 35px;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+    .request-btn:hover {
+        background: #222;
+        box-shadow: 0 5px 15px rgba(27,82,136,0.3);
+    }
+</style>
+<!-- PRODUCTS ENDS HERE -->
+
+
+
+  <!-- footer starts here  -->
+    <!-- footer starts here  -->
+   <footer style="background-color:#2f4554; color:#fff;">
+
+  <div class="container py-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+
+        <div class="d-flex align-items-center mb-3">
+          <img src="images/logo.jpeg" style="height:50px; margin-right:10px;">
+          <h2 style="font-size:40px; font-weight:500; margin:0;">Rongzhiyue</h2>
+        </div>
+
+        <p style="opacity:0.8;font-size: 22px;">
+          Rongzhiyue Import & Export Co., Ltd., 
+        </p>
+
+      </div>
+
+      <div class="col-lg-6">
+
+        <div class="row">
+          <div class="col-12 mb-4 d-flex align-items-start">
+            <div class="icon-circle me-3">
+              📞
+            </div>
+            <div>
+              <h6 class="mb-1">Phone</h6>
+              <p class="mb-0"></p>
+            </div>
+          </div>
+          <div class="col-12 mb-4 d-flex align-items-start">
+            <div class="icon-circle me-3">
+              ✉️
+            </div>
+            <div>
+              <h6 class="mb-1">Email</h6>
+              <p class="mb-0"></p>
+            </div>
+          </div>
+
+          <div class="col-12 d-flex align-items-start">
+            <div class="icon-circle me-3">
+              📍
+            </div>
+            <div>
+              <h6 class="mb-1">Address</h6>
+              <p class="mb-0"></p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</footer>
+
+<style>
+  .icon-circle {
+    width:50px;
+    height:50px;
+    background:#fff;
+    color:#2f4554;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+  }
+
+  footer h6 {
+    font-weight:500;
+  }
+
+  footer p {
+    opacity:0.8;
+    font-size:14px;
+  }
+</style>
+  <!-- footer ends here  -->
+   
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

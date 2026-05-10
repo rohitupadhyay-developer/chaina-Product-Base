@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inditex Navigation - Centered Logo</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  
+ 
+
+    <style>
+        body {
+            font-family: 'cormorant garamond',  'cormorant garamond';
+            padding-top: 100px; /* Just for demo visibility */
+            background-color: #f8f9fa;
+        }
+
+        .navbar-custom {
+            background-color: #fff;
+            padding: 15px 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .nav-link-custom {
+            color: #333 !important;
+            font-weight: 500;
+            margin-right: 20px;
+            font-size: 15px;
+        }
+
+        .nav-link-custom:hover {
+            color: #0056b3 !important;
+        }
+
+        .utility-nav {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            font-weight: 700;
+            color: #333;
+        }
+        .utility-item {
+            margin-left: 20px;
+            cursor: pointer;
+        }
+
+       
+        .brand-text {
+            font-weight: 900;
+            color: #002060;
+            font-size: 22px;
+            letter-spacing: 1px;
+            line-height: 1.1;
+        }
+        .brand-sub {
+            font-size: 10px;
+            color: #555;
+            display: block;
+            font-weight: normal;
+        }
+
+        @media (min-width: 992px) {
+            .navbar-brand-centered {
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            
+            .navbar-nav {
+                margin-right: 150px; 
+            }
+        }
+
+        @media (max-width: 991px) {
+            .utility-nav {
+                display: none; 
+            }
+            
+           
+            .navbar-brand-centered {
+                margin: 0 auto;
+            }
+            
+            
+            .navbar-collapse {
+                margin-top: 15px;
+                border-top: 1px solid #eee;
+                padding-top: 10px;
+                text-align: center;
+            }
+            
+            .utility-mobile {
+                display: block;
+                margin-top: 15px;
+                padding-top: 15px;
+                border-top: 1px dashed #ddd;
+            }
+        }
+    </style>
+
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container-fluid position-relative">
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <a class="navbar-brand navbar-brand-centered" href="#">
+                <img src="images/logo.jpeg" alt="Logo" class="me-2  d-inline-block align-top " style="height: 50px; width: auto;">
+               
+            </a>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link nav-link-custom dropdown-toggle" href="#" data-bs-toggle="dropdown">Product Categories</a>
+                        <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Cotton Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Spandex Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Nylon Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Blended Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Twill Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Satin Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Customized Fabrics</a></li>
+</ul>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="#">News</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="d-lg-none utility-mobile">
+                    <span class="fw-bold me-3">CHINA</span>
+                    <!-- <span class="text-muted me-3">EN / ES</span> 
+                    <i class="fas fa-search"></i>-->
+                </div>
+
+            </div>
+
+            <div class="utility-nav d-none d-lg-flex ms-auto">
+                <div class="utility-item">CHINA</div>
+                <!-- <div class="utility-item text-muted">EN / ES</div>
+                <div class="utility-item"><i class="fas fa-search"></i></div> -->
+            </div>
+
+        </div>
+    </nav>
+  
+
+
+  <!-- section ends here  -->
+
+
+  <!-- CONTACT SCETINON STARTS HERE   -->
+   
+
+    <!-- CONTACT SECTION STARTS HERE  -->
+     <section style="padding: 100px 0; background-color: #f8fafd;">
+    <div class="container">
+        <div class="row g-5">
+            
+            <div class="col-lg-5">
+                <span style="color: #222; font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 10px;">
+                    Get In Touch
+                </span>
+                <h2 style="font-family: cormorant garamond; font-weight: 700; font-size: 2.5rem; color: #222; margin-bottom: 40px;">
+                    Let's Start a Conversation
+                </h2>
+
+                <div class="contact-info-list">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <p>Keqiao District, Shaoxing, Zhejiang, China</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <p>+86-180-7221-8036</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                        <p>sales@rongzhiyue.cn</p>
+                        </div>
+                    </div>
+
+                    <!-- <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <strong>Business Hours</strong>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM (CST)</p>
+                        </div>
+                    </div> -->
+                </div>
+
+                <a href="https://wa.me/8618072218036" class="whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="contact-form-card">
+                    <h4 style="margin-bottom: 30px; font-weight: 700;">Send us a Message</h4>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Your Name *</label>
+                                <input type="text" class="form-control" placeholder="John Doe">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" placeholder="john@company.com">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Company Name</label>
+                                <input type="text" class="form-control" placeholder="Your Company">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Phone Number</label>
+                                <input type="text" class="form-control" placeholder="+86-180-7221-8036">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Subject</label>
+                                <input type="text" class="form-control" placeholder="How can we help you?">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Message *</label>
+                                <textarea class="form-control" rows="5" placeholder="Tell us about your fabric requirements, quantities, specifications..."></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="submit-btn">
+                                    Send Message <i class="fas fa-paper-plane ms-2"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="mt-5 pt-5 text-center">
+            <h5 style="font-family: cormorant garamond; font-weight: 700;">Our Location</h5>
+            <p style="color: #666; font-size: 0.9rem;">Keqiao District, Shaoxing City, Zhejiang Province, China</p>
+            <div style="border-radius: 15px; overflow: hidden; height: 350px; box-shadow: 0 10px 30px rgba(0,0,0,0.08);">
+    <iframe
+        src="https://www.google.com/maps?q=Keqiao%20District,%20Shaoxing%20City,%20Zhejiang%20Province,%20China&output=embed"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    .contact-item { display: flex; align-items: flex-start; margin-bottom: 25px; }
+    .contact-icon { 
+        width: 45px; height: 45px; background: #dbe7f0; color: #222; 
+        border-radius: 10px; display: flex; align-items: center; 
+        justify-content: center; margin-right: 15px; font-size: 1.1rem;
+    }
+    .contact-item p { margin: 0; color: #666; font-size: 0.95rem; }
+    
+    .whatsapp-btn {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 100%; padding: 15px; border: 1px solid #28a745; color: #28a745;
+        border-radius: 10px; text-decoration: none; font-weight: 600;
+        transition: 0.3s; margin-top: 20px;
+    }
+    .whatsapp-btn:hover { background: #28a745; color: white; }
+
+    .contact-form-card {
+        background: white; padding: 40px; border-radius: 15px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.05); border: 1px solid #eee;
+    }
+    .form-label { font-size: 0.85rem; font-weight: 700; color: #1a2a3a; margin-bottom: 8px; }
+    .form-control { padding: 12px; border-radius: 8px; border: 1px solid #dee2e6; font-size: 0.95rem; }
+    .submit-btn {
+        background: #fff; color: #222; border:1px solid #222; padding: 15px 30px;
+        border-radius: 8px; font-weight: 600; width: 100%; transition: 0.3s;
+    }
+    .submit-btn:hover { background: #222; color: white; transform: translateY(-2px); }
+
+    iframe {
+    transition: transform 0.4s ease;
+}
+iframe:hover {
+    transform: scale(1.02);
+}
+</style>
+    <!-- CONTACT SECTION ENDS HERE  -->
+
+  <!-- CONTACT SCETINON ENDS HERE   -->
+
+
+    <!-- footer starts here  -->
+  <!-- footer starts here  -->
+   <footer style="background-color:#2f4554; color:#fff;">
+
+  <div class="container py-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+
+        <div class="d-flex align-items-center mb-3">
+          <img src="images/logo.jpeg" style="height:50px; margin-right:10px;">
+          <h2 style="font-size:40px; font-weight:500; margin:0;">Rongzhiyue</h2>
+        </div>
+
+        <p style="opacity:0.8;font-size: 22px;">
+          Rongzhiyue Import & Export Co., Ltd., 
+        </p>
+
+      </div>
+
+      <div class="col-lg-6">
+
+        <div class="row">
+          <div class="col-12 mb-4 d-flex align-items-start">
+            <div class="icon-circle me-3">
+              📞
+            </div>
+            <div>
+              <p class="mb-0">+86-180-7221-8036</p>
+            </div>
+          </div>
+          <div class="col-12 mb-4 d-flex align-items-start">
+            <div class="icon-circle me-3">
+              ✉️
+            </div>
+            <div>
+              <p class="mb-0">sales@rongzhiyue.cn</p>
+            </div>
+          </div>
+
+          <div class="col-12 d-flex align-items-start">
+            <div class="icon-circle me-3">
+              📍
+            </div>
+            <div>
+              <p class="mb-0">Keqiao District, Shaoxing, Zhejiang, China</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</footer>
+
+<style>
+  .icon-circle {
+    width:50px;
+    height:50px;
+    background:#fff;
+    color:#2f4554;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+  }
+
+  footer h6 {
+    font-weight:500;
+  }
+
+  footer p {
+    opacity:0.8;
+    font-size:14px;
+  }
+</style>
+  <!-- footer ends here  -->
+   
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inditex Navigation - Centered Logo</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="css/custom.css">
+    
+</head>
+<body>
+  
+ 
+
+    <style>
+        body {
+            font-family: 'cormorant garamond',  'cormorant garamond';
+            padding-top: 100px; /* Just for demo visibility */
+            background-color: #f8f9fa;
+        }
+
+        .navbar-custom {
+            background-color: #fff;
+            padding: 15px 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .nav-link-custom {
+            color: #333 !important;
+            font-weight: 500;
+            margin-right: 20px;
+            font-size: 15px;
+        }
+
+        .nav-link-custom:hover {
+            color: #0056b3 !important;
+        }
+
+        .utility-nav {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            font-weight: 700;
+            color: #333;
+        }
+        .utility-item {
+            margin-left: 20px;
+            cursor: pointer;
+        }
+
+       
+        .brand-text {
+            font-weight: 900;
+            color: #002060;
+            font-size: 22px;
+            letter-spacing: 1px;
+            line-height: 1.1;
+        }
+        .brand-sub {
+            font-size: 10px;
+            color: #555;
+            display: block;
+            font-weight: normal;
+        }
+
+        @media (min-width: 992px) {
+            .navbar-brand-centered {
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            
+            .navbar-nav {
+                margin-right: 150px; 
+            }
+        }
+
+        @media (max-width: 991px) {
+            .utility-nav {
+                display: none; 
+            }
+            
+           
+            .navbar-brand-centered {
+                margin: 0 auto;
+            }
+            
+            
+            .navbar-collapse {
+                margin-top: 15px;
+                border-top: 1px solid #eee;
+                padding-top: 10px;
+                text-align: center;
+            }
+            
+            .utility-mobile {
+                display: block;
+                margin-top: 15px;
+                padding-top: 15px;
+                border-top: 1px dashed #ddd;
+            }
+        }
+    </style>
+
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container-fluid position-relative">
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <a class="navbar-brand navbar-brand-centered" href="#">
+                <img src="images/logo.jpeg" alt="Logo" class="me-2  d-inline-block align-top " style="height: 50px; width: auto;">
+               
+            </a>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link nav-link-custom dropdown-toggle" href="#" data-bs-toggle="dropdown">Product Categories</a>
+                        <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Cotton Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Spandex Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Nylon Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Blended Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Twill Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Satin Fabric</a></li>
+    <li><a class="dropdown-item" href="#">Customized Fabrics</a></li>
+</ul>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="#">News</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="d-lg-none utility-mobile">
+                    <span class="fw-bold me-3">CHINA</span>
+                    <!-- <span class="text-muted me-3">EN / ES</span> 
+                    <i class="fas fa-search"></i>-->
+                </div>
+
+            </div>
+
+            <div class="utility-nav d-none d-lg-flex ms-auto">
+                <div class="utility-item">CHINA</div>
+                <!-- <div class="utility-item text-muted">EN / ES</div>
+                <div class="utility-item"><i class="fas fa-search"></i></div> -->
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- hero section starts here  -->
+     
+<section class="video-container-pro">
+    
+    <div class="video-inner">
+        <iframe 
+            src="https://www.youtube.com/embed/RRv5udKGG68?autoplay=1&mute=1&loop=1&playlist=RRv5udKGG68&controls=0&modestbranding=1&rel=0&iv_load_policy=3"
+            allow="autoplay; encrypted-media"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- overlay (optional dark effect) -->
+    <div class="video-overlay"></div>
+
+</section>
+
+
+<style>
+
+.video-container-pro {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background: #000;
+}
+
+/* VIDEO CENTER FIX */
+.video-inner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translate(-50%, -50%);
+}
+
+.video-inner iframe {
+    width: 100vw;
+    height: 56.25vw; /* 16:9 */
+    min-height: 100vh;
+    min-width: 177.77vh;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1.15);
+    border: none;
+
+   
+    pointer-events: none;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.35); 
+    z-index: 2;
+}
+
+
+@media (max-width: 768px) {
+    .video-container-pro {
+        height: 60vh;
+    }
+
+    .video-inner iframe {
+        width: 250vw;
+        transform: translate(-50%, -50%) scale(1.2);
+    }
+}
+
+</style>
+   <!-- brands section  -->
+    <div class="brand-strip">
+        <div class="container">
+            <span>Trusted by leading brands</span>
+            <div class="logo-row">
+                <img  src="images/mango-4.svg" alt="Zara" >
+                <img  src="images/Joe Fresh.svg" alt="Zara">
+                <img  src="images/big-w-1.png" alt="Zara" style="height: 150px;">
+                <img  src="images/kroger-1.png" alt="Zara" style="height: 100px;">
+                <img  src="images/logo-celio-2016.svg" alt="Zara">
+                <img  src="images/woolworths-1.png" alt="Zara" style="height:200px;">
+                <img  src="images/we-are1.png" alt="Zara" style="height: 80px;">
+                <img  src="images/primark.svg" alt="Zara">
+                <img  src="images/m-s-2.svg" alt="Zara" style="height: 70px;">
+                
+            </div>
+        </div>
+    </div>
+   <!-- brands section  -->
+
+
+          <!-- who we are section start  -->
+          <section class="who">
+
+  <img src="newimages/3.png" class="bg-img" alt="bg">
+
+  <div class="content-box">
+    <h1>Who we are</h1>
+
+    <p>
+      Rongzhiyue Import & Export Co., Ltd., based in Shaoxing, China, is a trusted global supplier of high-quality textiles including cotton, spandex, nylon, and blended fabrics. Partnered with Shenhua Textile Co., Ltd. (est. 2003), we combine advanced manufacturing with skilled expertise to deliver premium cotton, twill, satin, and customized fabric solutions to brands and wholesalers worldwide.
+    </p>
+
+    <p>
+      We specialize in cotton, spandex, nylon, and high-performance fabrics with strong focus on quality and innovation.
+    </p>
+
+    <p>
+      With over two decades of experience, we deliver premium textile solutions with advanced manufacturing.
+    </p>
+
+  </div>
+
+</section>
+<!-- who we are section start  -->
+
+<!-- Vision & Mission  Start-->
+
+<section class="vision-section">
+  <div class="container">
+    
+    
+    <div class="left-content">
+      <h1 style="color:#000">Our Vision & Mission</h1>
+
+      <div class="bottom-img">
+        <img src="newimages/team-work.jpg" alt="Team Work">
+      </div>
+    </div>
+
+
+    <div class="right-content">
+      <div class="top-img">
+        <img src="newimages/puzzle.jpg" alt="Puzzle Team">
+      </div>
+
+      <p class="vision-text">
+        To become a globally trusted business solutions provider known for 
+        driving excellence, innovation, and sustainable success.
+      </p>
+
+      <p class="mission-text">
+        To empower organizations through personalized strategies, cutting-edge 
+        technologies, and a commitment to delivering measurable results.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Vision & Mission End -->
+<!-- section start -->
+<section class="brp-hero-section">
+    <div class="brp-hero-wrap">
+        
+        <div class="brp-hero-text">
+            <h1>Powering Millions of Uses Through Reliable Innovation.</h1>
+            <p>
+                Recognized as an enterprise of scale in 2008, the company has consistently demonstrated strong financial performance. 
+                Our annual turnover exceeds 2 million Yuan, reflecting stable operations, growing market demand, and sustained growth.
+            </p>
+        </div>
+
+        <div class="brp-hero-image">
+            <img src="newimages/performance1.jpg" alt="Business Growth">
+        </div>
+
+    </div>
+</section>
+<!-- section End -->
+<!-- Our Strength -->
+<section class="brp-strength">
+  <div class="brp-wrap">
+
+    <div class="brp-left">
+      <h2 style="color:#000">Strength of <br> the company</h2>
+    </div>
+
+    <div class="brp-right">
+
+      <div class="brp-card">
+        <img src="newimages/icons1.png" alt="">
+        <p>Creativity and innovation in design</p>
+      </div>
+
+      <div class="brp-card">
+        <img src="newimages/icons2.png" alt="">
+        <p>Advanced Material Innovation</p>
+      </div>
+
+      <div class="brp-card">
+        <img src="newimages/icons4.png" alt="">
+        <p>Category addition</p>
+      </div>
+
+      <div class="brp-card">
+        <img src="newimages/icnons6.png" alt="">
+        <p>Multi-Product Capability</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- Our Strength -->
+
+
+<section class="container-fluid p-0 " style="margin-top : 250px;">
+  <div class="row g-0">
+
+    <div class="col-md-4">
+      <div class="stat-card">
+        <img src="images/carousel-1.jpg" alt="">
+        <div class="stat-overlay">
+          <div>
+            <div class="stat-number">214</div>
+            <div class="stat-labels">MARKETS</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="stat-card">
+        <img src="images/carousel-2.jpg" alt="">
+        <div class="stat-overlay">
+          <div>
+            <div class="stat-number">170</div>
+            <div class="stat-labels">MILLION+ UNITS MANUFACTURED</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="stat-card">
+        <img src="images/carousel-3.jpg" alt="">
+        <div class="stat-overlay">
+          <div>
+            <div class="stat-number">2040</div>
+            <div class="stat-labels">NET ZERO COMMITMENT</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- card section -->
+
+    <!-- <section class="narrative-section" style="margin-top: 30px !important;">
+        <div class="container">
+            <p>Looking back inspires us to look forward. Our heritage and performance are the foundation for infinite possibilities, collaborations and positive impact to come.</p>
+            <a href="about.html" class="text-link">Our History</a>
+        </div>
+    </section> -->
+<style>
+.containerss {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    padding: 100px 0px;
+}
+
+
+.left {
+    width: 50%;
+}
+
+.left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.right {
+    width: 50%;
+    background-color: #fff; 
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+    text-align: center;
+}
+
+
+.right h1 {
+    font-size: 70px;
+    margin-bottom: 30px;
+    font-family: 'Georgia', serif;
+    color: #000;
+}
+
+.right p {
+    font-size: 22px;
+    line-height: 1.6;
+    max-width: 600px;
+    color: #000;
+}
+@media (max-width: 992px) {
+    .containerss {
+        flex-direction: column;
+        height: auto;
+        padding: 50px 0;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+    .left img {
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .right {
+        padding: 40px;
+    }
+
+    .right h1 {
+        font-size: 40px;
+        color: #000;
+    }
+
+    .right p {
+        font-size: 18px;
+        color: #000;
+    }
+}
+
+
+@media (max-width: 576px) {
+    .right {
+        padding: 30px 20px;
+    }
+
+    .right h1 {
+        font-size: 32px;
+        color: #000;
+    }
+
+    .right p {
+        font-size: 16px;
+        line-height: 1.5;
+        color: #000;
+    }
+
+    .left img {
+        height: 250px;
+    }
+}
+</style>
+<section class="containerss">
+    
+    <div class="left">
+        <img src="newimages/indus1.png" alt="Machine">
+    </div>
+
+    <div class="right">
+        <h1>What we do</h1>
+        <p>
+            We specialize in the development and manufacturing of a wide spectrum of woven fabrics.
+            Our product portfolio spans natural, regenerated, and synthetic fibers, catering to
+            diverse industry needs with high-quality standards.
+        </p>
+    </div>
+
+</section>
+    <!-- product cards  -->
+
+<section class="products">
+<div class="section-header">
+    <h2>Our Products</h2>
+    <p>Explore our premium range of high-quality fabrics designed for performance, comfort, and durability.</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="images/spandex-fabric.jpg">
+      <div class="overlay">
+        <h3>Spandex Fabric</h3>
+        <button class="wa-btn" onclick="sendWhatsApp('Spandex Fabric')">Enquiry Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/modal-fabric.jpg">
+      <div class="overlay">
+        <h3>Modal Fabric</h3>
+        <button class="wa-btn" onclick="sendWhatsApp('Modal Fabric')">Enquiry Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/nylon-fabric.jpg">
+      <div class="overlay">
+        <h3>Nylon Fabric</h3>
+        <button class="wa-btn" onclick="sendWhatsApp('Nylon Fabric')">Enquiry Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/cotton-fabric.jpg">
+      <div class="overlay">
+        <h3>Cotton Fabric</h3>
+        <button class="wa-btn" onclick="sendWhatsApp('Cotton Fabric')">Enquiry Now</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<a href="https://wa.me/919897012345" class="wa-float" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Font Awesome (icon ke liye) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+.wa-float {
+  position: fixed;
+  width: 55px;
+  height: 55px;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 26px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wa-float:hover {
+  background-color: #20ba5a;
+  color: #fff;
+}
+</style>
+
+<script>
+function sendWhatsApp(product){
+  let number = "919897012345"; 
+  let msg = `Hello, I want enquiry for ${product}`;
+  let url = `https://wa.me/${number}?text=${encodeURIComponent(msg)}`;
+  window.open(url, '_blank');
+}
+</script>
+
+    <style>
+
+
+.products {
+  padding: 50px 20px;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+  color: #fff;
+  text-align: center;
+}
+
+.overlay h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+
+.wa-btn {
+  display: inline-block;
+  background: #25D366;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.wa-btn:hover {
+  background: #1ebe5d;
+}
+
+
+.wa-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: #fff;
+  font-size: 22px;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  z-index: 999;
+}
+
+
+@media(max-width: 992px){
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media(max-width: 768px){
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 480px){
+  .grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #222;
+  position: relative;
+}
+
+
+.section-header h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #25D366;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+.section-header p {
+  font-size: 16px;
+  color: #666;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+</style>
+<!-- graph -->
+<section class="overview">
+  <img src="newimages/graphs1.png" class="graph-img">
+</section>
+<style>.overview {
+  background: #fff;
+  padding: 20px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.overview h2 {
+  font-size: 60px;
+  margin-bottom: 50px;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.graph-img {
+  width: 100%;
+  max-width: 900px;
+}</style>
+
+<style>
+.overviews {
+  background: #fff;
+  padding: 20px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.overviews h2 {
+  font-size: 60px;
+  margin-bottom: 50px;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.graph-img {
+  width: 100%;
+  max-width: 900px;
+}</style>
+<!-- graph -->
+    <!-- feature section -->
+     <style>
+     
+      .features-section {
+    background-color: var(--color-secondary);
+    padding: 5rem 0;
+}
+
+@media (min-width: 768px) {
+    .features-section {
+        padding: 8rem 0;
+    }
+}
+
+.grayscale {
+    filter: grayscale(100%);
+}
+
+/* ===================================
+   About Section
+   =================================== */
+.about-section {
+    padding: 5rem 0;
+}
+
+@media (min-width: 768px) {
+    .about-section {
+        padding: 8rem 0;
+    }
+}
+
+.stats-row {
+    max-width: 64rem;
+    margin: 0 auto 5rem;
+}
+
+.stat-number-dark {
+    font-family: var(--font-display);
+    font-size: 1.875rem;
+    font-weight: 300;
+    color: var(--color-foreground);
+}
+
+@media (min-width: 768px) {
+    .stat-number-dark {
+        font-size: 2.5rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .stat-number-dark {
+        font-size: 3rem;
+    }
+}
+
+.stat-label-dark {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-muted);
+    margin-top: 0.5rem;
+}
+
+.about-image {
+    max-width: 80rem;
+    margin: 0 auto;
+}
+
+.about-image img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+}
+
+     </style>
+  <!-- <section style="background-color: #F5F2EF; padding-top: 5rem; padding-bottom: 8rem;">
+  <div class="container px-4">
+    <div class="row gx-5 align-items-center justify-content-center" style="max-width: 72rem; margin: 0 auto;">
+      <div class="order-2 order-lg-1 col-lg-6">
+        
+        <h2 class="twr-title">About Us</h2>
+
+        <p class="twr-text">
+         SHENHUA TEXTILE CO.,LTD. was founded in June 2003, covering an area of 65 acres with the total construction area of 38,000 square meters.We are a professional and emerging enterprise integrating the production and sales of top-grade cotton elastic fabric. Our annual output exceeds 2 million Yuan. In 2008, our company was named on the scale of enterprise. Now, we own 300 sets of jet loom machines, and have more than 260 employees including more than 100 technical persons.Main products: 100%cotton fabric, cotton twill fabric, satin drill fabric ...
+        </p>
+
+        <a href="about.html" class="twr-link btn-outline-dark">READ MORE</a>
+      </div>
+      <div class="order-1 order-lg-2 col-lg-6">
+        <img 
+          src="images/factory.jpg" 
+          alt="Team collaboration" 
+          class="w-100" 
+          style="aspect-ratio: 4 / 5; object-fit: cover; filter: grayscale(100%);"
+        >
+      </div>
+    </div>
+  </div>
+</section> -->
+
+   
+     
+    
+
+     <!-- about section ends here  -->
+<!-- <section class="vk-apart-section">
+  <div class="vk-apart-container">
+
+    <h2 class="vk-apart-title">What Sets Us Apart</h2>
+
+    <p class="vk-apart-text">
+      Experienced professionals.<br>
+      Ethical relationship with vendors.<br>
+      Transparent and ethical business dealings.<br>
+      Experience in rapid response and quick response programs in bulk.<br>
+      Versatile fabrics in all blends suitable for all genders in different styles.<br>
+      Expertise in color matching with self approval status for various brands
+    </p>
+
+  </div>
+</section>
+<style>
+.vk-apart-section {
+  background-color: #F5F2EF;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.vk-apart-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.vk-apart-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #222;
+  position: relative;
+}
+
+.vk-apart-title::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #25D366;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+.vk-apart-text {
+  font-size: 25px;
+  line-height: 1.8;
+  color: #000;
+  
+}
+
+/* responsive */
+@media(max-width:768px){
+  .vk-apart-title {
+    font-size: 28px;
+  }
+
+  .vk-apart-text {
+    font-size: 16px;
+  }
+}</style> -->
+
+     <!-- OUR STRENGTHS STARTS HERE -->
+   <style>
+   /* --- OUR STRENGTHS SECTION --- */
+.strengths-section {
+    background-color: #fff;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.strengths-title {
+    font-size: 2.2rem;
+    font-weight: 400; 
+    color: #1a2a3a;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.strengths-intro {
+    max-width: 900px;
+    margin: 0 auto 50px auto;
+    color: #333;
+    font-size: 1.15rem;
+    line-height: 1.6;
+}
+
+/* 5-Column Grid adjustments */
+.strengths-gallery {
+    margin-bottom: 50px;
+}
+
+.strengths-img-wrapper {
+    overflow: hidden;
+    margin-bottom: 20px; /* spacing for mobile when they stack */
+}
+
+.strengths-img {
+    width: 100%;
+    height: 450px; /* Forces all images to be the same height */
+    object-fit: cover; /* Prevents stretching */
+    filter: grayscale(100%); /* Makes all images Black & White */
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+/* Optional: Slight zoom and color reveal on hover */
+.strengths-img-wrapper:hover .strengths-img {
+    transform: scale(1.03);
+    /* Remove the line below if you want them to stay B&W permanently */
+    filter: grayscale(0%); 
+}
+
+.strengths-footer-text {
+    max-width: 1000px;
+    margin: 0 auto;
+    color: #444;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 991px) {
+    .strengths-img {
+        height: 350px;
+    }
+    .strengths-title {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .strengths-img {
+        /* Increasing height slightly since the image is now full-width */
+        height: 400px; 
+    }
+    .strengths-intro {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+}
+  </style>
+  
+  
+
+<!-- <section class="strengths-section">
+    <div class="container-fluid px-4 px-lg-5"> 
+        
+        <h2 class="strengths-title">Our Strengths</h2>
+        
+        <p class="strengths-intro">
+            Each season is grounded in comprehensive research and fabric exploration, translating insights into thoughtfully crafted, elevated designs.
+        </p>
+
+        <div class="row gx-2 strengths-gallery row-cols-1 row-cols-md-3 row-cols-lg-5 justify-content-center">
+            
+            <div class="col">
+                <div class="strengths-img-wrapper">
+                    <img src="images/Picture1.jpg" class="strengths-img" alt="Fabric working process">
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="strengths-img-wrapper">
+                    <img src="images/Picture2.jpg" class="strengths-img" alt="Design sketches">
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="strengths-img-wrapper">
+                    <img src="images/Picture3.jpg" class="strengths-img" alt="Garment manufacturing">
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="strengths-img-wrapper">
+                    <img src="images/Picture4.jpg" class="strengths-img" alt="Fabric swatches">
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="strengths-img-wrapper">
+                    <img src="images/Picture5.jpg" class="strengths-img" alt="Finished clothing rack">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="strengths-footer-text">
+            <p class="mb-2">Newness in fabric is explored through curated research books, highlighting textures, constructions, and finishes aligned with current and emerging trends.</p>
+            <p class="fw-bold" style="color: #1a2a3a;">A process rooted in research, innovation, and refined design.</p>
+        </div>
+
+    </div>
+</section> -->
+<!-- OUR STRENGTHS ENDS HERE -->
+
+
+
+   
+      <section class="fabric-stats-section">
+  <div class="container">
+
+    <!-- Stats Row -->
+    <div class="row text-center justify-content-center fabric-stats">
+      <div class="col-6 col-md-3">
+        <div class="stat-value">10+</div>
+        <div class="stat-labels">YEARS EXPERIENCE</div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="stat-value">50+</div>
+        <div class="stat-labels">COUNTRIES SERVED</div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="stat-value">1000+</div>
+        <div class="stat-labels">FABRIC VARIETIES</div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="stat-value">500m+</div>
+        <div class="stat-labels">ANNUAL CAPACITY</div>
+      </div>
+    </div>
+
+    <!-- Image Row -->
+    <div class="row">
+      <div class="col-12">
+        <div class="fabric-image-wrap">
+          <img src="images/carousel-1.jpg" alt="">
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+  <!-- section ends here -->
+
+
+  <!-- section starts here  -->
+   <section>
+
+  <!-- TOP FEATURES -->
+  <!-- <div class="container" style="padding:100px 0;">
+    <div class="row text-center">
+
+      <div class="col-md-3 mb-4">
+        <div style="font-size:16px; letter-spacing:2px; margin-bottom:12px;">
+          OEM/ODM
+        </div>
+        <p style="font-size:14px; color:#555; line-height:1.6; max-width:220px; margin:0 auto;">
+          Custom fabric development tailored to your specifications
+        </p>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <div style="font-size:16px; letter-spacing:2px; margin-bottom:12px;">
+          QUALITY CERTIFIED
+        </div>
+        <p style="font-size:14px; color:#555; line-height:1.6; max-width:240px; margin:0 auto;">
+          ISO 9001, OEKO-TEX certified production
+        </p>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <div style="font-size:16px; letter-spacing:2px; margin-bottom:12px;">
+          GLOBAL SHIPPING
+        </div>
+        <p style="font-size:14px; color:#555; line-height:1.6; max-width:260px; margin:0 auto;">
+          Fast delivery to 50+ countries with FOB/CIF terms
+        </p>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <div style="font-size:16px; letter-spacing:2px; margin-bottom:12px;">
+          LOW MOQ
+        </div>
+        <p style="font-size:14px; color:#555; line-height:1.6; max-width:230px; margin:0 auto;">
+          Flexible minimum orders starting from 500 meters
+        </p>
+      </div>
+
+    </div>
+  </div> -->
+
+  <section class="overviews">
+  <img src="newimages/graph2.png" class="graph-img">
+</section>
+
+<section class="vk-video-section">
+  <div class="vk-video-container">
+    <div class="vk-video-box">
+      <video id="myVideo" width="600" controls>
+  <source src="logo-images/chain1-website.mp4" type="video/mp4">
+</video>
+
+
+    </div>
+    <div class="vk-video-content">
+    
+      <p class="vk-video-text">
+        We drive innovation
+through continuous
+exploration of fibers,
+blends, and fabric
+constructions, combining
+material science with
+market-driven design to
+create versatile and high
+performance woven
+fabrics.
+      </p>
+
+     
+    </div>
+
+  </div>
+</section>
+<script>
+let video = document.getElementById("myVideo");
+
+video.addEventListener("loadedmetadata", function() {
+    video.currentTime = video.duration / 2;
+});
+</script>
+<style>
+.vk-video-section {
+  background-color: #F5F2EF;
+  padding: 80px 20px;
+}
+
+.vk-video-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.vk-video-box {
+  flex: 1;
+}
+
+/* 🔥 FIXED VIDEO (NO CUT + PROPER FIT) */
+.vk-video-box iframe {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border-radius: 10px;
+  border: none;
+}
+
+.vk-video-content {
+  flex: 1;
+}
+
+.vk-video-title {
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.vk-video-text {
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  color: #000;
+  text-align: justify;
+}
+
+.vk-video-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid #000;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #000;
+  transition: 0.3s;
+}
+
+.vk-video-btn:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* CTA SECTION */
+.cta-section {
+  background: #f7f4ef;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.cta-title {
+  color: #222;
+  font-size: 42px;
+  margin-bottom: 24px;
+}
+
+.cta-text {
+  color: #222;
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 640px;
+  margin: 0 auto 40px;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cta-btn {
+  border: 1px solid #222;
+  color: #222;
+  padding: 14px 34px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: #222;
+  color: #fff;
+}
+
+/* MOBILE */
+@media(max-width: 768px){
+  .vk-video-container {
+    flex-direction: column;
+  }
+
+  .vk-video-title {
+    font-size: 28px;
+  }
+
+  .vk-video-text {
+    font-size: 18px;
+  }
+}
+</style>
+
+
+<section class="vk-video-section">
+  <div class="vk-video-container">
+    
+    <div class="vk-video-box">
+        <video id="myVideo" width="600" controls>
+  <source src="logo-images/chain2-website.mp4" type="video/mp4">
+</video>
+    </div>
+
+    <div class="vk-video-content">
+      <p class="vk-video-text">
+        Our garment development process is driven by in-depth research and 
+        continuous analysis of seasonal trend reports and international runway insights. 
+        By closely tracking evolving fashion directions, we translate global trends into 
+        commercially viable, on-trend garment concepts.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+  <!-- section ends here  -->
+<!-- brands section  -->
+    <div class="brand-strip">
+        <div class="container">
+            <span></span>
+            <div class="logo-row">
+                <img  src="logo-images/Better_Cotton.png" alt="Zara" >
+                <img  src="logo-images/Recycled Claim Standard.png" alt="Zara">
+                <img  src="logo-images/organic-blended.png" alt="Zara">
+                <img  src="logo-images/Livaeco-logo.png" alt="Zara">
+                <img  src="logo-images/tencel-logo.png" alt="Zara">
+                <img  src="logo-images/lenzing-modal.png" alt="Zara">
+                <img  src="logo-images/global-recycled.png" alt="Zara">
+                <img  src="logo-images/ecovero.png" alt="Zara">
+                
+                
+            </div>
+        </div>
+    </div>
+   <!-- brands section  -->
+  <!-- footer starts here  -->
+   <footer style="background-color:#2f4554; color:#fff;">
+
+  <div class="container py-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+
+        <div class="d-flex align-items-center mb-3">
+          <img src="images/logo.jpeg" style="height:50px; margin-right:10px;">
+          <h2 style="font-size:40px; font-weight:500; margin:0;">Rongzhiyue</h2>
+        </div>
+
+        <p style="opacity:0.8;font-size: 22px;">
+          Rongzhiyue Import & Export Co., Ltd., 
+        </p>
+
+      </div>
+
+      <div class="col-lg-6">
+
+        <div class="row">
+          <div class="col-12 mb-4 d-flex align-items-start">
+            <div class="icon-circle me-3">
+              📞
+            </div>
+            <div>
+              <p class="mb-0">+86-180-7221-8036</p>
+            </div>
+          </div>
+          <div class="col-12 mb-4 d-flex align-items-start">
+            <div class="icon-circle me-3">
+              ✉️
+            </div>
+            <div>
+              <p class="mb-0">sales@rongzhiyue.cn</p>
+            </div>
+          </div>
+
+          <div class="col-12 d-flex align-items-start">
+            <div class="icon-circle me-3">
+              📍
+            </div>
+            <div>
+              <p class="mb-0">Keqiao District, Shaoxing, Zhejiang, China</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</footer>
+
+<style>
+  .icon-circle {
+    width:50px;
+    height:50px;
+    background:#fff;
+    color:#2f4554;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+  }
+
+  footer h6 {
+    font-weight:500;
+  }
+
+  footer p {
+    opacity:0.8;
+    font-size:14px;
+  }
+</style>
+  <!-- footer ends here  -->
+   
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
